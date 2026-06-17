@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alcohol Medicinal</title>
+    <style>
+        :root { --primary-color: #e74c3c; --secondary-color: #2c3e50; --background-color: #f5f6fa; --card-color: #ffffff; --text-color: #333333; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; }
+        body { background-color: var(--background-color); color: var(--text-color); padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; }
+        .detail-container { background-color: var(--card-color); border-radius: 15px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.1); display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+        .detail-img { width: 100%; height: 100%; min-height: 250px; object-fit: cover; }
+        .detail-info { padding: 25px; display: flex; flex-direction: column; }
+        .detail-info h2 { color: var(--secondary-color); margin-bottom: 15px; border-bottom: 2px solid var(--primary-color); padding-bottom: 10px; }
+        .detail-info ul { margin: 15px 0; padding-left: 20px; }
+        .detail-info li { margin-bottom: 8px; }
+        
+        /* Botón de regresar real */
+        .btn-back { display: inline-block; background-color: var(--secondary-color); color: white; padding: 12px 20px; text-decoration: none; border-radius: 25px; font-weight: bold; margin-top: 20px; text-align: center; align-self: flex-start; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="detail-container">
+            <img src="https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&q=80&w=600" alt="Propiedades del Alcohol" class="detail-img">
+            <div class="detail-info">
+                <h2>Alcohol Medicinal (70°)</h2>
+                <p>El alcohol etílico al 70% es uno de los antisépticos más eficaces disponibles para el entorno médico y doméstico.</p>
+                
+                <h3>Propiedades principales:</h3>
+                <ul>
+                    <li><strong>Antiséptico potente:</strong> Elimina rápidamente bacterias, virus y hongos.</li>
+                    <li><strong>Acción rápida:</strong> Desnaturaliza las proteínas celulares microbianas en segundos.</li>
+                    <li><strong>Concentración óptima:</strong> El porcentaje al 70% permite una mejor penetración celular que el de 96°.</li>
+                </ul>
+                <p>⚠️ <em>Nota: No se recomienda aplicar directamente sobre heridas abiertas profundas.</em></p>
+                
+                <!-- Enlace que apunta de regreso al index principal -->
+                <a href="index.html" class="btn-back">← Volver al Botiquín</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
